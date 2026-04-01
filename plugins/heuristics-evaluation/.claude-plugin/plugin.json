@@ -1,0 +1,12 @@
+{
+  "name": "heuristics-evaluation",
+  "description": "Run a systematic usability audit using Nielsen's 10 Usability Heuristics. Produces severity-rated findings with per-finding cards, formal reports, and cognitive walkthrough methodology.",
+  "version": "1.1.0",
+  "author": {
+    "name": "Anderson Wang"
+  },
+  "homepage": "https://github.com/AndersonWang/heuristics-evaluation-skill",
+  "repository": "https://github.com/AndersonWang/heuristics-evaluation-skill",
+  "license": "MIT",
+  "keywords": ["ux", "usability", "heuristics", "nielsen", "design-review"]
+}

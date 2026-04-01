@@ -1,0 +1,25 @@
+{
+  "name": "heuristics-evaluation-skill",
+  "owner": {
+    "name": "Anderson Wang"
+  },
+  "metadata": {
+    "description": "A structured Nielsen heuristics evaluation skill for Claude Code. Produces severity-rated usability findings with Good/Bad examples, 3-factor severity scoring, formal report templates, and cognitive walkthrough methodology."
+  },
+  "plugins": [
+    {
+      "name": "heuristics-evaluation",
+      "source": "./plugins/heuristics-evaluation",
+      "description": "Run a systematic usability audit using Nielsen's 10 Usability Heuristics. Produces severity-rated findings (0–4), per-finding cards with recommendations, and optional formal reports.",
+      "version": "1.1.0",
+      "author": {
+        "name": "Anderson Wang"
+      },
+      "homepage": "https://github.com/AndersonWang/heuristics-evaluation-skill",
+      "repository": "https://github.com/AndersonWang/heuristics-evaluation-skill",
+      "license": "MIT",
+      "keywords": ["ux", "usability", "heuristics", "nielsen", "design-review", "accessibility", "evaluation"],
+      "category": "design"
+    }
+  ]
+}
